@@ -1,0 +1,45 @@
+# === 环境变量、密钥与私有凭据 ===
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+
+# === 本地学情数据库与隐私快照 ===
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+mirror/
+backups/
+data/user/
+
+# === 电子教材、试卷原件与手写笔迹大文件 ===
+textbooks/pdfs/
+papers/
+uploads/
+ink_strokes/
+
+# === 固件镜像、安装包与取证日志 ===
+firmware/gsi/
+firmware/backup/
+firmware/logs/
+*.img
+*.apk
+*.zip
+*.tar.gz
+
+# === 常见开发、构建与系统产物 ===
+__pycache__/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.gradle/
+local.properties
+.DS_Store
+Thumbs.db
